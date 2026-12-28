@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kasuga 3D Assets</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --surface: #141822;
+      --surface-hover: #1b2130;
+      --border: #262e40;
+      --text: #f3f5f9;
+      --muted: #9aa4b8;
+      --accent: #7c5cff;
+      --accent-2: #00d4ff;
+      --badge: #ff4d6d;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top center, #161b2e 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 48px 20px 64px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+      border: 1px solid rgba(0, 212, 255, 0.3);
+      background: rgba(0, 212, 255, 0.08);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .cards {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      background: var(--surface-hover);
+      border-color: var(--accent);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+    .card-title {
+      font-size: 1.12rem;
+      font-weight: 600;
+    }
+    .price-badge {
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(124, 92, 255, 0.18);
+      color: #c9baff;
+      border: 1px solid rgba(124, 92, 255, 0.35);
+    }
+    .sale-badge {
+      background: rgba(255, 77, 109, 0.16);
+      color: #ff9bb0;
+      border-color: rgba(255, 77, 109, 0.35);
+    }
+    .card-desc {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .card-url {
+      margin-top: 8px;
+      font-size: 0.82rem;
+      color: var(--accent-2);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    #privacy h2 {
+      color: var(--text);
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+    #privacy p {
+      margin-bottom: 8px;
+    }
+    .copyright {
+      margin-top: 16px;
+      font-size: 0.82rem;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="tag">Kasuga 3D</span>
+      <h1>Kasuga 3D Assets</h1>
+      <p>Stylized characters, game-ready 3D bundles, and retro rendering tools.</p>
+    </header>
+
+    <section class="cards" aria-label="Featured Releases and Links">
+      <a class="card" href="https://kasuga.itch.io" target="_blank" rel="noopener noreferrer">
+        <div class="card-top">
+          <span class="card-title">Game-Ready &amp; Stylized 3D Bundle</span>
+          <span class="price-badge sale-badge">$37 — Christmas Sale $57 Value until Jan 5</span>
+        </div>
+        <p class="card-desc">Curated game-ready stylized 3D assets and models ready for your projects.</p>
+        <div class="card-url">https://kasuga.itch.io</div>
+      </a>
+
+      <a class="card" href="https://kasujin.itch.io" target="_blank" rel="noopener noreferrer">
+        <div class="card-top">
+          <span class="card-title">90% Off 3D Anime Character Bundle</span>
+          <span class="price-badge">$149</span>
+        </div>
+        <p class="card-desc">Complete collection of 3D anime characters at 90% off.</p>
+        <div class="card-url">https://kasujin.itch.io</div>
+      </a>
+
+      <a class="card" href="https://kasuga.itch.io/su3yaki" target="_blank" rel="noopener noreferrer">
+        <div class="card-top">
+          <span class="card-title">SU3YAKI PS1 Renderer</span>
+          <span class="price-badge">Tool</span>
+        </div>
+        <p class="card-desc">Authentic retro PS1-style rendering solution for 3D creators.</p>
+        <div class="card-url">https://kasuga.itch.io/su3yaki</div>
+      </a>
+
+      <a class="card" href="https://taplink.cc/kasuga" target="_blank" rel="noopener noreferrer">
+        <div class="card-top">
+          <span class="card-title">All Links</span>
+          <span class="price-badge">Directory</span>
+        </div>
+        <p class="card-desc">Social profiles, storefronts, and official Kasuga links.</p>
+        <div class="card-url">https://taplink.cc/kasuga</div>
+      </a>
+    </section>
+
+    <footer id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>This static landing page for Kasuga 3D Assets does not collect, store, sell, or share personal data, and does not use tracking cookies or third-party analytics.</p>
+      <p>External links direct to third-party storefronts and platforms (such as itch.io and Taplink), which operate under their own respective privacy policies. Any automated integrations or Meta App API connections associated with Kasuga 3D Assets process only the minimum data authorized by the account owner and do not retain or distribute personal user information.</p>
+      <p class="copyright">&copy; 2026 Kasuga 3D Assets. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
